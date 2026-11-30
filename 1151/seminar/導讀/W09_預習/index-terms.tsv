@@ -6,15 +6,15 @@
 # patterns：正文比對字串，以 ; 分隔，空白則用 display；ASCII 字串比對時前後不得接英文字母。
 # see：「see:X」為不採之異名，只產生「見 X」；「seealso:X;Y」產生「參見」。一詞只掛一類，每類至少兩詞有標到。
 kind	class	display	sort	patterns	see
-term	司法審查權限之歸屬	司法至上		司法至上;judicial supremacy
-term	司法審查權限之歸屬	解釋至上		解釋至上	seealso:司法至上
-term	司法審查權限之歸屬	解釋權限		解釋權限;interpretive authority
-term	司法審查權限之歸屬	司法審查		司法審查;違憲審查
-term	司法審查權限之歸屬	人民憲政主義		人民憲政主義;popular constitutionalism
-term	司法審查權限之歸屬	共和派		共和派;Jeffersonian	seealso:人民憲政主義
-term	司法審查權限之歸屬	聯邦派		聯邦派
-term	司法審查權限之歸屬	Cooper 規則		Cooper 規則	seealso:司法至上
-term	司法審查權限之歸屬	本人與代理人		代理人;principal
+term	違憲審查權限之歸屬	司法至上		司法至上;judicial supremacy
+term	違憲審查權限之歸屬	解釋至上		解釋至上	seealso:司法至上
+term	違憲審查權限之歸屬	解釋權限		解釋權限;interpretive authority
+term	違憲審查權限之歸屬	司法審查		司法審查;違憲審查
+term	違憲審查權限之歸屬	人民憲政主義		人民憲政主義;popular constitutionalism
+term	違憲審查權限之歸屬	共和派		共和派;Jeffersonian	seealso:人民憲政主義
+term	違憲審查權限之歸屬	聯邦派		聯邦派
+term	違憲審查權限之歸屬	Cooper 規則		Cooper 規則	seealso:司法至上
+term	違憲審查權限之歸屬	本人與代理人		代理人;principal
 term	定紛止爭論	定紛止爭		定紛止爭;定紛;settlement
 term	定紛止爭論	一階定紛與二階定紛		一階;二階
 term	定紛止爭論	與內容無關之理由		與內容無關;content-independent
@@ -53,7 +53,7 @@ term	憲法審判之審議	外部審議		外部審議
 term	憲法審判之審議	無須理由的領域		無須理由;reason free zone
 term	憲法審判之審議	解釋保留		解釋保留;réserves d'interprétation
 term	定紛止爭論	settlement			see:定紛止爭
-term	司法審查權限之歸屬	違憲審查			see:司法審查
+term	違憲審查權限之歸屬	違憲審查			see:司法審查
 person		Alexander, Larry	Alexander	Alexander
 person		Schauer, Frederick	Schauer	Schauer
 person		Kramer, Larry D.	Kramer	Kramer
