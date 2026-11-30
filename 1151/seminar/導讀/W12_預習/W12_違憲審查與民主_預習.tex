@@ -14,6 +14,7 @@
 \addbibresource{bib/60_court.bib}
 \addbibresource{bib/70_implications.bib}
 \addbibresource{bib/80_comparison.bib}
+\addbibresource{bib/85_reading_qa.bib}
 \CourseNotesMeta{違憲審查與民主：第 12 週預習}{王逸帆}
 \CourseNotesChinese[部]
 \CourseNotesLawIndexes[noautomatic]
@@ -51,6 +52,7 @@
 \input{Teile/60_court}
 \input{Teile/70_implications}
 \input{Teile/80_comparison}
+\input{Teile/85_reading_qa}
 
 \backmatter
 \printbibliography[heading=bibintoc]
@@ -58,6 +60,7 @@
 \printindex[terms]
 \printindex[statutes]
 \printindex[cases]
-\printindex[persons]
+% 人名索引末頁欄高超出 7.8pt（2026-11-30）：容許 \indexspace 收縮
+{\raggedbottom\def\indexspace{\par\vskip 8pt plus 3pt minus 6pt\relax}\printindex[persons]}
 
 \end{document}
