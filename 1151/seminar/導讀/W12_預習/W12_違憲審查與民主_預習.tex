@@ -1,0 +1,63 @@
+\documentclass[11pt,oneside,openany]{book}
+
+% 東吳大學法研所「憲法專題研究（一）」第 12 週（2026-11-30）預習問答集：
+% Goldstein, 40 W. Pol. Q. 391 (1987)；Ghosh, 30 OJLS 327 (2010)。版式照 W11。編譯：./build.sh。
+
+\def\TransLaTeXDir{../../../../../1142/Translation/LaTeX}
+\input{\TransLaTeXDir/course-notes.sty}
+\addbibresource{refs.bib}
+\addbibresource{bib/10_history.bib}
+\addbibresource{bib/20_guardian.bib}
+\addbibresource{bib/30_consent.bib}
+\addbibresource{bib/40_lottery.bib}
+\addbibresource{bib/50_poll.bib}
+\addbibresource{bib/60_court.bib}
+\addbibresource{bib/70_implications.bib}
+\addbibresource{bib/80_comparison.bib}
+\CourseNotesMeta{違憲審查與民主：第 12 週預習}{王逸帆}
+\CourseNotesChinese[部]
+\CourseNotesLawIndexes[noautomatic]
+
+\providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\makeatletter\def\LTcaptype{table}\makeatother
+
+\newcommand{\pg}[1]{（#1）}
+\newcommand{\en}[1]{\textit{#1}}
+\newif\ifshowindex \showindextrue
+\newcommand{\ix}[2]{\ifshowindex\index[#1]{#2}\fi}
+\setlength{\emergencystretch}{2em}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+
+\newcommand{\documentversion}{v0.1（2026-11-30）}
+
+\begin{document}
+
+\frontmatter
+\coursetitle{違憲審查與民主}{第 12 週預習：Goldstein 與 Ghosh}%
+  {東吳大學法律學系研究所　憲法專題研究（一）\\115 學年度第 1 學期　第 12 週（2026 年 11 月 30 日）}%
+  {\documentversion}
+\tableofcontents
+
+\chapter*{凡例}
+\addcontentsline{toc}{chapter}{凡例}
+\input{Teile/00_note}
+
+\mainmatter
+\input{Teile/10_history}
+\input{Teile/20_guardian}
+\input{Teile/30_consent}
+\input{Teile/40_lottery}
+\input{Teile/50_poll}
+\input{Teile/60_court}
+\input{Teile/70_implications}
+\input{Teile/80_comparison}
+
+\backmatter
+\printbibliography[heading=bibintoc]
+\IfFileExists{Teile/90_index_xref.tex}{\input{Teile/90_index_xref}}{}
+\printindex[terms]
+\printindex[statutes]
+\printindex[cases]
+\printindex[persons]
+
+\end{document}
