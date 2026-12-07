@@ -1,0 +1,63 @@
+\documentclass[11pt,oneside,openany]{book}
+
+% 東吳大學法研所「憲法專題研究（一）」第 13 週（2026-12-07）預習問答集：
+% Friedman, 91 Mich. L. Rev. 577 (1993)；Benhabib, 9 Global Constitutionalism 506 (2020)。版式照 W12。編譯：./build.sh。
+
+\def\TransLaTeXDir{../../../../../1142/Translation/LaTeX}
+\input{\TransLaTeXDir/course-notes.sty}
+\addbibresource{refs.bib}
+\addbibresource{bib/10_majoritarian.bib}
+\addbibresource{bib/20_framers.bib}
+\addbibresource{bib/30_premises.bib}
+\addbibresource{bib/40_dialogue.bib}
+\addbibresource{bib/50_constraint.bib}
+\addbibresource{bib/60_cosmopolitan.bib}
+\addbibresource{bib/70_dialogic.bib}
+\addbibresource{bib/80_comparison.bib}
+\CourseNotesMeta{違憲審查與民主：第 13 週預習}{王逸帆}
+\CourseNotesChinese[部]
+\CourseNotesLawIndexes[noautomatic]
+
+\providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\makeatletter\def\LTcaptype{table}\makeatother
+
+\newcommand{\pg}[1]{（#1）}
+\newcommand{\en}[1]{\textit{#1}}
+\newif\ifshowindex \showindextrue
+\newcommand{\ix}[2]{\ifshowindex\index[#1]{#2}\fi}
+\setlength{\emergencystretch}{2em}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+
+\newcommand{\documentversion}{v0.1（2026-12-07）}
+
+\begin{document}
+
+\frontmatter
+\coursetitle{違憲審查與民主}{第 13 週預習：Friedman 與 Benhabib}%
+  {東吳大學法律學系研究所　憲法專題研究（一）\\115 學年度第 1 學期　第 13 週（2026 年 12 月 7 日）}%
+  {\documentversion}
+\tableofcontents
+
+\chapter*{凡例}
+\addcontentsline{toc}{chapter}{凡例}
+\input{Teile/00_note}
+
+\mainmatter
+\input{Teile/10_majoritarian}
+\input{Teile/20_framers}
+\input{Teile/30_premises}
+\input{Teile/40_dialogue}
+\input{Teile/50_constraint}
+\input{Teile/60_cosmopolitan}
+\input{Teile/70_dialogic}
+\input{Teile/80_comparison}
+
+\backmatter
+\printbibliography[heading=bibintoc]
+\IfFileExists{Teile/90_index_xref.tex}{\input{Teile/90_index_xref}}{}
+\printindex[terms]
+\printindex[statutes]
+\printindex[cases]
+\printindex[persons]
+
+\end{document}
