@@ -1,0 +1,81 @@
+cue	before	after	basis
+13	中文院的旗派	中研院的期刊	上下文：老師談自己發表的文章，中研院法學期刊
+13	德國人講的 grundrecht	德國人講的 Grundrecht	德文名詞首字大寫
+14	那 grundrecht	那 Grundrecht	德文名詞首字大寫
+15	沒有成本的	沒有成文的	上下文：不成文基本權，未出現在憲法文字
+18	這邊文章	這篇文章	上下文
+23	History of Empirical Fact	History as Empirical Fact	Goldstein 原文 392 頁小標
+33	History of legitimation	History as Legitimation	Goldstein 原文 395 頁小標
+47	unreturned fundamental	unwritten fundamental	Goldstein 原文 399 頁節名 UNWRITTEN FUNDAMENTAL RIGHTS JURISPRUDENCE
+59	自憲者的原意	制憲者的原意	上下文：original intent
+74	卸票	謝票	上下文：選後
+74	跌破隱進	跌破眼鏡	成語
+78	中學會	中選會	上下文：辦選舉、投開票
+83	投改票數	投開票所	上下文：每個地方差兩三票，全部投開票所合計
+84	自限原意	制憲原意	上下文：original intent
+91	從導演講	從導言講	上下文：先講前言或先講結論
+92	political law scholarship	public law scholarship	Goldstein 原文 391 頁首句
+93	non-variously-ess。你看	known variously as。你看	Goldstein 原文 391：known variously as
+93	non-ess	known as	上下文：老師比較 known as 與 known variously as
+93	但是 non-variously-ess	但是 known variously as	Goldstein 原文 391
+93	extra-tactualist	extra-textualist	Goldstein 原文 391
+93	non-impropertingist	non-interpretivist	Goldstein 原文 391
+94	subplementarist	supplementers	Goldstein 原文 391
+94	it is a purpose for	it is appropriate for	Goldstein 原文 391
+95	yes, fundamental right	as fundamental right	Goldstein 原文 391：announce as "fundamental rights"
+95	把某一個權力宣告	把某一個權利宣告	上下文：particular right
+97	民視暗示	明示暗示	上下文：implied
+97	你現在講差距，	你現在講插句，	上下文：括號內 neither…nor… 為插句；W12 chunk2 cue 229 老師說「插句」
+97	差距是什麼	插句是什麼	同上
+97	cross-door	clause	Goldstein 原文 391：neither in a particular clause
+97	某個文具裡	某個文句裡	上下文：下句「某個條文裡」
+98	你可以把某個權力把它	你可以把某個權利把它	上下文：宣告為根本基本權
+98	end.	and	Goldstein 原文 391：and to strike down actions
+100	樣。strike-downs	樣。strike down	Goldstein 原文 391：strike down
+100	先講 strike-downs	先講 strike down	同上
+100	這個 strike-downs	這個 strike down	同上
+101	廢除、strike-downs	廢除、strike down	同上
+104	to the world by a body of	to the rule by a bevy of	Goldstein 原文 391：the rule "by a bevy of Platonic Guardians"
+104	Protonic	Platonic	同上
+108	Protonic	Platonic	同上
+108	judge,learned hand	Judge Learned Hand	Goldstein 原文 391
+108	judge hand	Judge Hand	同上
+109	stripe down	strike down	Goldstein 原文 391
+109	在這頂上	在這點上	上下文
+110	thatappears to underly and mysterious content.	that appears to underly this jurisprudence.	Goldstein 原文 391
+112	兔的後面	to 的後面	上下文：appears to underly
+113	殺理學	法理學	上下文：jurisprudence
+124	如罪、無禮、無蹤	如墜五里霧中	成語
+126	如罪、無禮、無蹤	如墜五里霧中	成語
+128	392 月	392 頁	上下文：頁碼
+129	392 月	392 頁	同上
+130	392 月	392 頁	同上
+134	392 月	392 頁	同上
+156	賴清格	賴清德	名表
+161	其中選舉	期中選舉	上下文：midterm election
+163	五會議員	國會議員	上下文：眾議員全部、參議員三分之一
+187	Putin is most bluntly to what decrees	Putting it most bluntly, to what degree	Goldstein 原文 392
+189	consent of the government	consent of the governed	Goldstein 原文 392；下句譯作「被統治的同意」
+195	文藝沒有太大的出路	文義沒有太大的出入	上下文：評翻譯
+208	for government by consent of the government	for government by consent of the governed	Goldstein 原文 392
+208	就是 government by consent of the government	就是 government by consent of the governed	同上
+209	民有民智民想	民有民治民享	林肯語之通行中譯
+209	這就是民智。	這就是民治。	同上
+209	民智的意思	民治的意思	同上
+209	一個民智的政府	一個民治的政府	同上
+213	你不是有資本嗎	你不是有紙本嗎	上下文：電腦當掉
+213	你不是有資本嘛	你不是有紙本嘛	同上
+213	the role of the death	the role of the judge	Goldstein 原文 410
+214	duties bound to integrate	duty-bound to interpret	Goldstein 原文 410
+214	解釋成為憲法	解釋成文憲法	上下文：written Constitution
+218	接約可殺，所以	皆曰可殺，所以	成語
+218	接約不道德	皆曰不道德	同上
+218	哪邊文章	哪篇文章	上下文
+219	expressive will	expressed will	Goldstein 原文 410
+220	這個差距先跳過	這個插句先跳過	上下文：插句 expressed through the tacit consent system
+220	末世同意	默示同意	Goldstein 原文 410：tacit consent
+221	中間的差距	中間的插句	同 cue 220
+222	這個差距我剛才	這個插句我剛才	同上
+222	你就掉過	你就跳過	上下文
+225	必須服音於	必須服膺於	上下文
+225	你們是服音於	你們是服膺於	同上
