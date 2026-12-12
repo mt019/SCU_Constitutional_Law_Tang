@@ -1,0 +1,74 @@
+\documentclass[11pt,oneside,openany]{book}
+
+% 1151 憲法專題研究（東吳大學法律學系大學部，湯德宗老師）課程問答集。
+% 六則自 notes/docs/1151/constitution/問答.md 於 2026-11-17 轉入，此後本檔與 Teile/*.tex 為正本，md 凍結。
+% 宏包：Translation 倉 LaTeX/course-notes.sty 與 zh-law.sty。編譯：./build.sh。
+
+\def\TransLaTeXDir{../../../../1142/Translation/LaTeX}
+\input{\TransLaTeXDir/course-notes.sty}
+\addbibresource{refs.bib}
+\CourseNotesMeta{憲法專題研究（大學部）課程問答集}{王逸帆}
+\CourseNotesChinese[章]
+\CourseNotesLawIndexes[noautomatic]
+
+% pandoc 風格的條列命令
+\providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\setlength{\emergencystretch}{2em}
+\captionsetup[table]{name=表}
+
+% 表格窄欄：不加粗表頭，列間以 booktabs 線區隔
+\newcommand{\tblsetup}{\small\setstretch{1.3}}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+
+% 表格內的引註（\tcite、\tfnflush）見 tfn.sty。
+\usepackage{tfn}
+
+% ===== 索引標記（名詞、人名、法規、裁判四份；排序碼照 skill index-system）=====
+% 名詞索引：第一層為上位概念（兩位數排序碼加類名），第二層為詞。
+\newcommand{\ixtC}[1]{\index[terms]{01@\zhlidxcat{禪宗與佛教史}!#1|hyperpage}}
+\newcommand{\ixtO}[1]{\index[terms]{02@\zhlidxcat{臺灣佛教教團}!#1|hyperpage}}
+\newcommand{\ixtS}[1]{\index[terms]{03@\zhlidxcat{政府體制類型}!#1|hyperpage}}
+\newcommand{\ixtE}[1]{\index[terms]{04@\zhlidxcat{國家元首之產生}!#1|hyperpage}}
+\newcommand{\ixtM}[1]{\index[terms]{05@\zhlidxcat{議會對政府之責任}!#1|hyperpage}}
+\newcommand{\ixtR}[1]{\index[terms]{06@\zhlidxcat{修憲與政黨協商}!#1|hyperpage}}
+\newcommand{\ixtJ}[1]{\index[terms]{07@\zhlidxcat{憲法法庭之組成與評議}!#1|hyperpage}}
+\newcommand{\ixtV}[2]{\index[terms]{#1|see{#2}}}
+% 人名索引：一層。
+\newcommand{\ixp}[1]{\index[persons]{#1|hyperpage}}
+% 法規索引：法域、法規、條項。法域與法規之排序碼寫在引數內。
+\newcommand{\ixs}[3]{\index[statutes]{#1!#2!#3|hyperpage}}
+\newcommand{\jROC}{01@\zhlidxcat{中華民國}}
+\newcommand{\jFR}{02@\zhlidxcat{法國}}
+\newcommand{\jDE}{03@\zhlidxcat{德國}}
+% 裁判索引：法域、法院、字號。
+\newcommand{\ixc}[3]{\index[cases]{#1!#2!#3|hyperpage}}
+
+\newcommand{\documentversion}{v0.2（2026-12-12，增第 4 章）}
+
+\begin{document}
+
+\frontmatter
+\coursetitle{憲法專題研究}{課程問答集}%
+  {東吳大學法律學系大學部　憲法專題研究\\115 學年度第 1 學期　湯德宗老師}%
+  {\documentversion}
+\tableofcontents
+
+\mainmatter
+% 一章一個主題；章內依問題的先後排列。
+\input{Teile/01_禪宗與臺灣佛教}
+\input{Teile/02_總統制與半總統制}
+\input{Teile/03_不信任案}
+\input{Teile/04_憲法法庭之組成}
+
+\appendix
+\input{Teile/A1_timeline}
+\input{Teile/A2_sources}
+
+\backmatter
+\printbibliography[heading=bibintoc]
+\printindex[terms]
+\printindex[statutes]
+\printindex[cases]
+\printindex[persons]
+
+\end{document}
