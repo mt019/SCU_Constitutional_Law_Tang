@@ -25,7 +25,11 @@ notes/site/
 notes/.cache/
 # 1151 逐字稿產線（研討會與憲法課兩門）：wav 中間產物與快取不進版控
 1151/*/asr/**/*.wav
-1151/*/asr/.cache/
+1151/*/asr/**/.cache/
+# 分段重轉的試轉稿，驗收通過後由腳本刪除；未通過而留下的不進版控（2026-12-13）
+1151/*/asr/**/*.chunks/
+1151/*/asr/**/*.resume[0-9]_*
+1151/*/asr/**/*.resume[0-9][0-9]_*
 1151/seminar/asr/trial/
 # 重轉比較用的產物（*.v2.*）、探查與修補的片段目錄（.probe/、.fix/）、-ojf 的大 json 不進版控（2026-11-24 站主裁定）；
 # 已提交的 W01 兩份 json 不受影響
@@ -33,6 +37,7 @@ notes/.cache/
 1151/*/asr/**/.probe/
 1151/*/asr/**/.fix/
 1151/*/asr/W*/*.json
+1151/*/asr/座談_*/*.json
 !1151/*/asr/W*/manifest.json
 # 1151 指定文獻：課程雲端硬碟取得的期刊論文與書籍章節，僅供修課研讀，不進公開版控
 1151/seminar/readings/W*/*.pdf

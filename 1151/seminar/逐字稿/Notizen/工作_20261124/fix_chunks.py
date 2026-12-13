@@ -293,6 +293,8 @@ def main():
             cmd += ["--known", known]
         cmd += ["--files", audio]
         rc = subprocess.run(cmd, stdin=subprocess.DEVNULL).returncode
+        if rc == 0:  # 驗收通過即刪試轉稿；未通過的留著供追查
+            shutil.rmtree(Path(prefix).parent / ".cache" / ("fix-" + Path(prefix).name), ignore_errors=True)
         summary.append((prefix, "通過" if rc == 0 else "asr_week 未過（rc=%d）" % rc))
     log("======== 總結")
     for p, s in summary:
